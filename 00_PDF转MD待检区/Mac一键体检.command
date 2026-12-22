@@ -1,0 +1,13 @@
+#!/bin/bash
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+VAULT_ROOT="$(dirname "$SCRIPT_DIR")"
+echo "======================================================="
+echo "       考研知识库 - PDF转MD自动化质检工作流 (Mac)"
+echo "======================================================="
+echo ""
+echo "正在扫描 $SCRIPT_DIR 下的所有 Markdown 草稿..."
+echo ""
+python3 "$VAULT_ROOT/tools/check_draft.py" "$SCRIPT_DIR"
+echo ""
+echo "======================================================="
+echo "检查完成！"

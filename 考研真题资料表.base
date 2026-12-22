@@ -1,0 +1,43 @@
+filters:
+  and:
+    - file.hasTag("考研真题")
+properties:
+  note.title:
+    displayName: 题目标题
+  note.subject:
+    displayName: 科目
+  note.year:
+    displayName: 年份
+  note.question_type:
+    displayName: 题型
+  note.chapter:
+    displayName: 章节
+  note.difficulty:
+    displayName: 难度
+  note.status:
+    displayName: 掌握状态
+views:
+  - type: table
+    name: 全部考研题目表
+    order:
+      - title
+      - subject
+      - year
+      - question_type
+      - chapter
+      - difficulty
+      - status
+    sort:
+      - property: year
+        direction: DESC
+      - property: question_type
+        direction: ASC
+  - type: kanban
+    name: 按掌握状态看板
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - subject
+      - difficulty

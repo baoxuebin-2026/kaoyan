@@ -1,0 +1,10 @@
+{
+  "cssTheme": "Blue Topaz",
+  "theme": "obsidian",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "page-width",
+    "dataview biaogeliekuan",
+    "tupianjuzhong"
+  ]
+}

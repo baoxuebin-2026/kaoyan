@@ -1,0 +1,31 @@
+filters:
+  and:
+    - file.hasTag("通信原理")
+properties:
+  note.title:
+    displayName: 章节题目本
+  note.chapter:
+    displayName: 所属章节
+  note.difficulty:
+    displayName: 难度
+  note.status:
+    displayName: 复习状态
+views:
+  - type: table
+    name: 各章习题汇总表
+    order:
+      - title
+      - chapter
+      - difficulty
+      - status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: kanban
+    name: 章节刷题看板
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - chapter
