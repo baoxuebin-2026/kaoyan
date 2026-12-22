@@ -1,22 +1,29 @@
 {
   "data_version": 2,
   "command_timeout": 5,
-  "templates_folder": "",
+  "templates_folder": "templates",
   "templates_pairs": [],
-  "trigger_on_file_creation_mode": "none",
+  "trigger_on_file_creation_mode": "folder_templates",
   "only_trigger_for_matching_files": false,
-  "auto_jump_to_cursor": false,
+  "auto_jump_to_cursor": true,
   "jump_to_cursor_after_file_name": false,
   "shell_path": "",
   "user_scripts_folder": "",
-  "folder_templates": [],
+  "folder_templates": [
+    {
+      "folder": "通信原理/郭宇春教材课后题",
+      "template": "templates/02_专业课_通信原理/通信原理_课后题与刷题模板.md"
+    }
+  ],
   "file_templates": [],
   "syntax_highlighting": true,
   "syntax_highlighting_mobile": false,
   "enabled_templates_hotkeys": [],
   "startup_templates": [],
   "intellisense_render": "1",
-  "ignore_folders_on_creation": [],
-  "template_folder": "templates",
+  "ignore_folders_on_creation": [
+    "templates",
+    "_archive"
+  ],
   "enabled_templates": []
 }
